@@ -1,17 +1,29 @@
 
+# LoadingScreen
 
-# SettingsScreen
+
+# MainScreen
+
+
+
+## SettingsContentScreen
 * accessed by tapping the ApplicationLogo
 
-# ClipScreen
 
-
-# SceneScreen
-
-
-# TakeScreen
+## ClipContentScreen
 
 
 
-# MixerScreen
+## SceneContentScreen
+
+
+
+## TakeContentScreen
+
+
+
+## MixerContentScreen
+
+
+## ArrangementContentScreen
 
