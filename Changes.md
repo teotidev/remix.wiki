@@ -1,4 +1,6 @@
-## 0.7.1 [UNRELEASED]
+## 0.7.2 [UNRELEASED]
+
+## 0.7.1 [08-27-2016]
 
 - Fixed - File not found Error in FileList browser.
 - Added - Import Group for machine header addition. Any Group exported from Guide will load at the specified machine index.
