@@ -1,5 +1,6 @@
 ## 0.7.1 [UNRELEASED]
 
+- Fixed - File not found Error in FileList browser.
 - Added - Import Group for machine header addition. Any Group exported from Guide will load at the specified machine index.
 - Added - Tap logo, Forum Support will open a browser and take you to the apps support forum.
 
