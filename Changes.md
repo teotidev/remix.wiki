@@ -1,4 +1,6 @@
-## 0.7.2-ALPHA [UNRELEASED]
+## 0.7.3-ALPHA [UNRELEASED]
+
+## 0.7.2-ALPHA [08-29-2016]
 
 - Added - Dialog/UI/Show file dialog scrollbar application setting.
 - Added - FileDialog - sort by default, name, time (asc/desc).
