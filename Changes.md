@@ -1,5 +1,9 @@
 ## 0.7.2-ALPHA [UNRELEASED]
 
+- Added - Dialog/UI/Show file dialog scrollbar application setting.
+- Added - FileDialog - sort by default, name, time (asc/desc).
+- Added - FileDialog List/Grid layout toggle button.
+
 ## 0.7.1-ALPHA [08-27-2016]
 
 - Fixed - File not found Error in FileList browser.
