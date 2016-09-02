@@ -1,5 +1,7 @@
 ## 0.7.3-ALPHA [UNRELEASED]
 
+- Fixed - Regression in double tap FileBrowser to drill into directory.
+
 ## 0.7.2-ALPHA [08-29-2016]
 
 - Added - Dialog/UI/Show file dialog scrollbar application setting.
