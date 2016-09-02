@@ -1,5 +1,6 @@
 ## 0.7.3-ALPHA [UNRELEASED]
 
+- Added - Clip can only be removed in Launcher when at IDLE state.
 - Added - Setting Launcher/Clip/Prompt for new Clip name.
 - Fixed - Regression in double tap FileBrowser to drill into directory.
 
