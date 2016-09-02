@@ -1,5 +1,6 @@
 ## 0.7.3-ALPHA [UNRELEASED]
 
+- Added - Setting Launcher/Clip/Prompt for new Clip name.
 - Fixed - Regression in double tap FileBrowser to drill into directory.
 
 ## 0.7.2-ALPHA [08-29-2016]
