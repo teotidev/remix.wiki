@@ -1,5 +1,7 @@
 ## 0.7.3-ALPHA [UNRELEASED]
 
+- Fixed - Random skipping clips not playing due to disk writing while changing screens.
+- Added - New Mixer screen with levels, eq and clip preview launcher. (effects are not yet implemented)
 - Added - Clip can only be removed in Launcher when at IDLE state.
 - Added - Setting Launcher/Clip/Prompt for new Clip name.
 - Fixed - Regression in double tap FileBrowser to drill into directory.
