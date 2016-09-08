@@ -1,4 +1,6 @@
-## 0.7.3-ALPHA [UNRELEASED]
+## 0.7.4-ALPHA [UNRELEASED]
+
+## 0.7.3-ALPHA [09-08-2016]
 
 - Fixed - Random skipping clips not playing due to disk writing while changing screens.
 - Added - New Mixer screen with levels, eq and clip preview launcher. (effects are not yet implemented)
