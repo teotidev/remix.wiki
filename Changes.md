@@ -1,5 +1,6 @@
 ## 0.7.4-ALPHA [UNRELEASED]
 
+- Added - New Setting General > UI > Iconize navigation drawer.
 - Removed - Template > Save as action.
 - Fixed - Initial directory location of file browser empty.
 
