@@ -1,4 +1,6 @@
-## 0.7.5-ALPHA [UNRELEASED]
+## 0.7.6-ALPHA [UNRELEASED]
+
+## 0.7.5-ALPHA [09-14-2016]
 
 - Fixed - Massive performance increase of disk writing operations, save, load, export, import.
 - Fixed - Initial install UI starts with navigation open, Scene Launcher screen.
