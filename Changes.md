@@ -1,5 +1,7 @@
 ## 0.7.5-ALPHA [UNRELEASED]
 
+- Added - Meta preview button to Load Template file browser.
+
 ## 0.7.4-ALPHA [09-13-2016]
 
 - Added - New Setting General > UI > Application screen scale.
