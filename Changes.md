@@ -1,5 +1,7 @@
 ## 0.7.5-ALPHA [UNRELEASED]
 
+- Fixed - Massive performance increase of disk writing operations, save, load, export, import.
+- Fixed - Initial install UI starts with navigation open, Scene Launcher screen.
 - Added - Meta preview button to Load Template file browser.
 
 ## 0.7.4-ALPHA [09-13-2016]
