@@ -1,4 +1,9 @@
-## 0.7.6-ALPHA [UNRELEASED]
+## 0.7.7-ALPHA [UNRELEASED]
+
+## 0.7.6-ALPHA [09-15-2016]
+
+- Updated App expiration.
+- Fixed - Possible error when stopping sequencer with dequeued and play clip.
 
 ## 0.7.5-ALPHA [09-14-2016]
 
