@@ -1,5 +1,6 @@
 ## 0.7.7-ALPHA [UNRELEASED]
 
+- Fixed - Mixer volume sliders now accept multi-touch.
 - Fixed - Takes; Export .caustic and .wav are hooked up again and do not throw errors.
 
 ## 0.7.6-ALPHA [09-15-2016]
