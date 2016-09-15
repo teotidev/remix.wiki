@@ -1,5 +1,7 @@
 ## 0.7.7-ALPHA [UNRELEASED]
 
+- Fixed - Takes; Export .caustic and .wav are hooked up again and do not throw errors.
+
 ## 0.7.6-ALPHA [09-15-2016]
 
 - Updated App expiration.
