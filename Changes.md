@@ -1,5 +1,7 @@
 ## 0.7.7-ALPHA [UNRELEASED]
 
+- Fixed - Import as sound core track name assignment.
+- Fixed - Arranger performance(still WIP but better), refreshing.
 - Fixed - Mixer volume sliders now accept multi-touch.
 - Fixed - Takes; Export .caustic and .wav are hooked up again and do not throw errors.
 
