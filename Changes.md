@@ -1,5 +1,6 @@
 ## 0.7.8-ALPHA [UNRELEASED]
 
+- Fixed - Take not refreshing after record when going back to takes after launcher.
 - Fixed - Mixer; flipped user interface, horz scroll on bottom.
 - Fixed - Mixer; vertical scrollbar proportions
 - Fixed - Mixer; effects not showing for loaded Template.
