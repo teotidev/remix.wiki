@@ -1,10 +1,13 @@
 ## 0.7.8-ALPHA [UNRELEASED]
 
-- Added - Setting Launcher > Clip > Auto create default Scenes.
+- Added - Setting Launcher > Scene > Prompt for new Scene name.
+- Fixed - Added Scene was not invalidating the app.
+- Added - Launcher; Tools > Create Default Scenes, will remove all Scenes and create defaults from all existing patterns.
+- Added - Setting; Launcher > Clip > Auto create default Scenes.
 - Added - Kill app after OK or Cancel selection of a Crash Dialog.
 - Fixed - Take not refreshing after record when going back to takes after launcher.
 - Fixed - Mixer; flipped user interface, horz scroll on bottom.
-- Fixed - Mixer; vertical scrollbar proportions
+- Fixed - Mixer; vertical scrollbar proportions.
 - Fixed - Mixer; effects not showing for loaded Template.
 - Fixed - Tapping Record twice null pointer.
 - Fixed - After load Template, null pointer on Clip tap.
