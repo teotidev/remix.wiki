@@ -1,5 +1,6 @@
-## 0.7.7-ALPHA [UNRELEASED]
+## 0.7.7-ALPHA [09-23-2016]
 
+- Changed - FILE FORMATS, Uninstall, 0.9.24 or greater is not compatible with earlier files.
 - Fixed - Import as sound core track name assignment.
 - Fixed - Arranger performance(still WIP but better), refreshing.
 - Fixed - Mixer volume sliders now accept multi-touch.
