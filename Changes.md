@@ -1,5 +1,8 @@
 ## 0.7.8-ALPHA [UNRELEASED]
 
+- Fixed - Tapping Record twice null pointer.
+- Fixed - After load Template, null pointer on Clip tap.
+
 ## 0.7.7-ALPHA [09-23-2016]
 
 - Changed - FILE FORMATS, Uninstall, 0.9.24 or greater is not compatible with earlier files.
