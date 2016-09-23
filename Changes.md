@@ -1,4 +1,6 @@
-## 0.7.8-ALPHA [UNRELEASED]
+## 0.7.9-ALPHA [UNRELEASED]
+
+## 0.7.8-ALPHA [09-23-2016]
 
 - Added - Setting Launcher > Scene > Prompt for new Scene name.
 - Fixed - Added Scene was not invalidating the app.
