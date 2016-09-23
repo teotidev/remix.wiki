@@ -1,5 +1,6 @@
 ## 0.7.8-ALPHA [UNRELEASED]
 
+- Added - Setting Launcher > Clip > Auto create default Scenes.
 - Added - Kill app after OK or Cancel selection of a Crash Dialog.
 - Fixed - Take not refreshing after record when going back to takes after launcher.
 - Fixed - Mixer; flipped user interface, horz scroll on bottom.
