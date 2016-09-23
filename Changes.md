@@ -1,5 +1,8 @@
 ## 0.7.8-ALPHA [UNRELEASED]
 
+- Fixed - Mixer; flipped user interface, horz scroll on bottom.
+- Fixed - Mixer; vertical scrollbar proportions
+- Fixed - Mixer; effects not showing for loaded Template.
 - Fixed - Tapping Record twice null pointer.
 - Fixed - After load Template, null pointer on Clip tap.
 
