@@ -1,4 +1,6 @@
-## 0.7.9-ALPHA [UNRELEASED]
+## 0.7.10-ALPHA [UNRELEASED]
+
+## 0.7.9-ALPHA [09-25-2016]
 
 - Added - FileDialog  - Import .caustic metadata preview improvements, machines used list.
 - Added - FileDialog - Preview widget for .caustic songs when creating from .caustic files.
