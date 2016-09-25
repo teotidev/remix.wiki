@@ -1,5 +1,7 @@
 ## 0.7.9-ALPHA [UNRELEASED]
 
+- Fixed - .temp directory in .metadata directory for Project was not getting emptied at app startup.
+
 ## 0.7.8-ALPHA [09-23-2016]
 
 - Added - Setting Launcher > Scene > Prompt for new Scene name.
