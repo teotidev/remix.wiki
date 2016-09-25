@@ -1,5 +1,6 @@
 ## 0.7.9-ALPHA [UNRELEASED]
 
+- Added - FileDialog - Preview widget for .caustic songs when creating from .caustic files.
 - Fixed - .temp directory in .metadata directory for Project was not getting emptied at app startup.
 
 ## 0.7.8-ALPHA [09-23-2016]
