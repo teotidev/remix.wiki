@@ -1,5 +1,6 @@
 ## 0.7.10-ALPHA [UNRELEASED]
 
+- Fixed - FileDialog - Sort by time was not correct, added icons for sort types.
 - Added - AboutDialog - Update check button. Will check for a newer version than what the app is running.
 - Fixed - FileDialog - Massive performance increase and memory saving with browsing directories.
 - Fixed - FileDialog - null pointer when selecting a parent directory while playing a .caustic file.
