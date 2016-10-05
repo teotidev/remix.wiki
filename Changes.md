@@ -1,5 +1,7 @@
 ## 0.7.11-ALPHA [UNRELEASED]
 
+- Fixed - Settings bug where dialog would not display.
+
 ## 0.7.10-ALPHA [09-30-2016]
 
 - Added - SettingsDialog - DoubleTap to reset setting, global reset with Refresh button, top right.
