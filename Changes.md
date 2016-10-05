@@ -1,5 +1,6 @@
 ## 0.7.11-ALPHA [UNRELEASED]
 
+- Fixed - Clip progress bar values when dequeued.
 - Fixed - Nasty bug where loading or creating a Template after already loaded Template, Play would not start queued clips.
 - Fixed - Settings bug where dialog would not display.
 
