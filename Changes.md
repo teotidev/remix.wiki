@@ -1,4 +1,6 @@
-## 0.7.11-ALPHA [UNRELEASED]
+## 0.7.12-ALPHA [UNRELEASED]
+
+## 0.7.11-ALPHA [10-10-2016]
 
 - Fixed - FileDialog - new from .caustic, delay was due to loading full preview rack, disabled temporarily until timing fixed.
 - Fixed - Mixer tweaks, UI still has bugs, not final.
