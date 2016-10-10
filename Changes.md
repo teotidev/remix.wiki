@@ -1,5 +1,6 @@
 ## 0.7.11-ALPHA [UNRELEASED]
 
+- Fixed - FileDialog - new from .caustic, delay was due to loading full preview rack, disabled temporarily until timing fixed.
 - Fixed - Mixer tweaks, UI still has bugs, not final.
 - Fixed - Arranger, total rewrite of UI for performance and memory.
 - Fixed - Clip progress bar values when dequeued.
