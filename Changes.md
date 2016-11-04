@@ -1,4 +1,8 @@
-## 0.7.13-ALPHA [UNRELEASED]
+## 0.7.14-ALPHA [UNRELEASED]
+
+## 0.7.13-ALPHA [11-04-2016]
+
+- Updated expire to 11-11-2016
 
 ## 0.7.12-ALPHA [10-17-2016]
 
