@@ -1,4 +1,8 @@
-## 0.8.1-BETA [UNRELEASED]
+## 0.8.2-BETA [UNRELEASED]
+
+## 0.8.1-BETA [11-15-2016]
+
+- Fixed - Key startup.
 
 ## 0.8.0-BETA [11-15-2016]
 
