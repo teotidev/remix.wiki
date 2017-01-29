@@ -1,4 +1,11 @@
-## 0.8.2-BETA [UNRELEASED]
+## 0.9.1-BETA [UNRELEASED]
+
+- Added - Allow left drawer dock in Portrait when drawer iconized.
+
+## 0.9.0-BETA [01-18-2017]
+
+- First release after 2 months, things fixed.
+- Mixer removed.
 
 ## 0.8.1-BETA [11-15-2016]
 
