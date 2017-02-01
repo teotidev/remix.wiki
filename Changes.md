@@ -1,5 +1,8 @@
-## 0.9.1-BETA [UNRELEASED]
+## 0.9.1-BETA [02-01-2017]
 
+- Note - There is performance issues in the UI right now so take it easy. :)
+- Added - Main display with Template name, Master VU, Tempo popup button, song position(not quite right yet).
+- Added - full Mixer states, MINIMIZED, AMP, SENDS, INSERTS(insert not hooked up and redraw issues)   
 - Added - Allow left drawer dock in Portrait when drawer iconized.
 
 ## 0.9.0-BETA [01-18-2017]
