@@ -1,3 +1,9 @@
+## 0.9.2-BETA [UNRELEASED]
+
+## 0.9.2-BETA [02-02-2017]
+
+- Fixed - Regression New Template from .caustic runtime error.
+
 ## 0.9.1-BETA [02-01-2017]
 
 - Note - There is performance issues in the UI right now so take it easy. :)
