@@ -1,4 +1,8 @@
-## 0.9.4-BETA [UNRELEASED]
+## 0.9.5-BETA [UNRELEASED]
+
+## 0.9.4-BETA [03-03-2017]
+
+- Updated framework, Remix is now in line with Guide 1.0.22.
 
 ## 0.9.3-BETA [02-15-2017]
 
