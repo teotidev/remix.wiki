@@ -1,4 +1,9 @@
-## 0.9.6-BETA [UNRELEASED]
+## 0.9.7-BETA [UNRELEASED]
+
+## 0.9.6-BETA [04-27-2017]
+
+- Fixed broken UI components from framework update.
+- Update Key.
 
 ## 0.9.5-BETA [03-23-2017]
 
