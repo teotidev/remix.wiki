@@ -1,4 +1,8 @@
-## 0.9.7-BETA [UNRELEASED]
+## 0.9.8-BETA [UNRELEASED]
+
+## 0.9.7-BETA [05-19-2017]
+
+- Inline with Guide 1.0.27, LGB 0.5.3
 
 ## 0.9.6-BETA [04-27-2017]
 
