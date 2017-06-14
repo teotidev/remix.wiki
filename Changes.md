@@ -1,4 +1,7 @@
-## 0.9.8-BETA [UNRELEASED]
+## 0.9.9-BETA [UNRELEASED]
+
+## 0.9.8-BETA [06-14-2017]
+- Update Key.
 
 ## 0.9.7-BETA [05-19-2017]
 
